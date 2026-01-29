@@ -53,8 +53,6 @@ for j in range(250):
 
     img.save('/content/faces/{}/{}.png'.format(emotion, str(j).zfill(4)))
 
-    # plt.imshow(img)
-
     !zip -r faces.zip /content/faces
 
     from google.colab import drive
@@ -62,4 +60,3 @@ for j in range(250):
 
     !scp '/content/faces.zip' '/content/gdrive/My Drive/SyntheticDatasetFaceGenerationStableDiffusion/faces.zip'
 
-    # plt.show()
