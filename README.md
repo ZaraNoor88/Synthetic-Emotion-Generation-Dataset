@@ -24,4 +24,4 @@ The generated images are saved into emotion-specific folders and can be used for
   <img width="512" height="512" alt="0090" src="https://github.com/user-attachments/assets/1af37928-bd19-42ac-88a2-cf4544d590c4" />
 
 
-
+You can check the dataset from https://drive.google.com/drive/folders/1mRNHb7lDZOKwhEI7lNxCCArLlHtMfTDy?usp=drive_link
